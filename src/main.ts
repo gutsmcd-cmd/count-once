@@ -19,7 +19,7 @@ function newCounter(): Counter {
 if (!st.counters.length) { const c = newCounter(); st.counters.push(c); st.active = c.id; save(); }
 const active = () => st.counters.find((c) => c.id === st.active) ?? st.counters[0];
 
-function setLang(l: Lang) { st.lang = l; t = dicts[l]; document.documentElement.lang = l; document.title = t.app; save(); render(); }
+function setLang(l: Lang) { st.lang = l; t = dicts[l]; document.documentElement.lang = l; document.title = 'Count Once'; save(); render(); }
 const fmt = (n: number) => n.toLocaleString(st.lang === 'ja' ? 'ja-JP' : 'en-US');
 const buzz = (ms: number | number[]) => { if (st.vibrate && navigator.vibrate) navigator.vibrate(ms); };
 
@@ -136,5 +136,5 @@ function render() {
   act?.scrollIntoView({ inline: 'center', block: 'nearest' });
 }
 document.documentElement.lang = st.lang;
-document.title = t.app;
+document.title = 'Count Once';
 render();
