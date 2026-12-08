@@ -7,7 +7,7 @@ interface Counter { id: string; name: string; count: number; step: number; color
 interface State { lang: Lang; counters: Counter[]; active: string; vibrate: boolean; seq: number }
 const COLORS = ['#7c3aed', '#e11d48', '#0ea5e9', '#16a34a', '#f59e0b', '#db2777', '#0d9488', '#475569'];
 const KEY = 'count-ippatsu:v1';
-const st: State = loadJSON<State>(KEY, { lang: 'ja', counters: [], active: '', vibrate: true, seq: 0 });
+const st: State = loadJSON<State>(KEY, { lang: 'en', counters: [], active: '', vibrate: true, seq: 0 });
 let t: Dict = dicts[st.lang];
 const save = () => saveJSON(KEY, st);
 const app = document.getElementById('app')!;

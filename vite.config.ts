@@ -12,8 +12,8 @@ export default defineConfig({
         name: 'Count Once',
         short_name: 'Count Once',
         description:
-          '大きなボタンで数えるカウンター。無料・広告なし・ログイン不要・オフライン対応。Tally counters with big buttons — free, no ads, no login, offline.',
-        lang: 'ja',
+          'Tally counters with big buttons — free, no ads, no login, offline.',
+        lang: 'en',
         theme_color: '#7C3AED',
         background_color: '#F7F4FE',
         display: 'standalone',
