@@ -8,7 +8,7 @@ export default defineConfig({
       registerType: 'autoUpdate',
       includeAssets: ['icons/*.png'],
       manifest: {
-        id: '/count-ippatsu/',
+        id: '/count-once/',
         name: 'Count Once',
         short_name: 'Count Once',
         description:
